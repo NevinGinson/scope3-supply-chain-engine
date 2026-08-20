@@ -1,0 +1,937 @@
+transaction_id,supplier_name,mapped_category,calculation_method,factor_id,factor_source,data_type,method_quality,source_reliability,factor_specificity,geographical_relevance,temporal_relevance,unit_clarity,mapping_confidence_score,completeness,double_counting_risk,overall_data_quality,data_quality_band
+TX-00001,Kundenlogistik West,9,supplier_specific,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,2,3,3,1,3,1,2,1,1.9,High
+TX-00002,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,2,1,2.0,High
+TX-00003,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00004,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,3,1,1,1.9,High
+TX-00005,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,2,1,2.2,Medium
+TX-00006,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00007,Beteiligung Holding,15,supplier_specific,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,4,2,1,2.55,Medium
+TX-00008,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00009,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00010,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00011,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,2,1,2.0,High
+TX-00012,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00013,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00014,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00015,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,1,2.65,Medium
+TX-00016,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,3,1,2,1,1,1,2.45,Medium
+TX-00017,Siemens Elektrotechnik,2,supplier_specific,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00018,Spedition Brenner Gmbh,4,supplier_specific,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,3,2.0,High
+TX-00019,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00020,Marriott Hotels,6,activity_based,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00021,Lohnfertigung Partner,10,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,1,2.65,Medium
+TX-00022,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00023,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00024,Verpackung Rhein GmbH,1,supplier_specific,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,1,1,1,1.95,High
+TX-00025,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00026,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00027,Polychem Benelux B.V,1,supplier_specific,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,2,1,2.25,Medium
+TX-00028,Marriott Hotels,6,activity_based,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00029,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00030,Spedition Brenner Gmbh,4,supplier_specific,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,1,3,3,1,3,1,1,3,1.8,High
+TX-00031,Maersk Line,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00032,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00033,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00034,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00035,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00036,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00037,Maersk Line,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00038,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00039,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00040,Lackfabrik Weber,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,2,1,1,1,3,1,1,1,1.3,High
+TX-00041,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00042,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00043,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00044,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00045,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00046,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00047,Stadtwerke Energie,3,unresolved,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,2,3,3,1,3,1,1,1,2.6,Medium
+TX-00048,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00049,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00050,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00051,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00052,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00053,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00054,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,1,1,1,2.8,Medium
+TX-00055,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,2,1,3.05,Medium
+TX-00056,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00057,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,2,1,2.85,Medium
+TX-00058,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00059,TUV Pruefzentrum,1,supplier_specific,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,3,1,1,2.45,Medium
+TX-00060,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00061,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00062,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00063,Deutsche Bahn,6,supplier_specific,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,1,3,3,1,3,1,2,3,1.9,High
+TX-00064,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,1,2.55,Medium
+TX-00065,Zeitarbeit Rhein,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,1,1.4,High
+TX-00066,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,4,1,1,2.75,Medium
+TX-00067,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00068,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00069,Lohnfertigung Partner,10,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00070,Entsorgung Sued GmbH,5,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,4,2.85,Medium
+TX-00071,Telekom Business,1,supplier_specific,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00072,Product Use Modelling,11,supplier_specific,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,3,1,1,2.1,Medium
+TX-00073,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00074,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00075,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00076,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,3,1,1,1.9,High
+TX-00077,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00078,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00079,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00080,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00081,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,2,1,2.85,Medium
+TX-00082,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00083,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,1,1,3.05,Medium
+TX-00084,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,2,4,2.35,Medium
+TX-00085,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00086,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00087,Lohnfertigung Partner,10,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00088,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00089,Hr Mobility Survey,7,unresolved,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,3,1,1,3.0,Medium
+TX-00090,Reinigung Service Plus,1,supplier_specific,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00091,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00092,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00093,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00094,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00095,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00096,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00097,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00098,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,2,1,2.95,Medium
+TX-00099,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00100,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00101,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,2,1,2.85,Medium
+TX-00102,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00103,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,4,1,1,2.85,Medium
+TX-00104,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00105,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00106,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,4,1,1,2.85,Medium
+TX-00107,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00108,Lackfabrik Weber,1,unresolved,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,2,4,4,1,3,1,2,1,2.95,Medium
+TX-00109,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00110,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00111,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00112,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00113,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,2,1,2.65,Medium
+TX-00114,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00115,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00116,Maersk Line,4,unresolved,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00117,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,2,1,2.2,Medium
+TX-00118,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00119,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00120,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00121,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,3,1,2.1,Medium
+TX-00122,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00123,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00124,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00125,Product Use Modelling,11,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,3,1.5,High
+TX-00126,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00127,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00128,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,1,2.55,Medium
+TX-00129,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00130,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00131,Semisource Asia,1,unresolved,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,3,1,3,1,2,1,2.95,Medium
+TX-00132,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00133,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,1,1,3.05,Medium
+TX-00134,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00135,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00136,Stadtwerke Energie,3,unresolved,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00137,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,4,1,1,2.75,Medium
+TX-00138,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00139,Hr Mobility Survey,7,unresolved,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,1,1,2.9,Medium
+TX-00140,Franchise Partner Nord,14,unresolved,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,4,2,1,3.35,Low
+TX-00141,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00142,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00143,Maersk,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00144,Aluminum Rheintal AG,1,supplier_specific,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00145,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00146,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00147,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00148,Lohnfertigung Partner,10,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00149,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00150,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00151,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00152,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00153,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00154,Spedition Brenner Gmbh,4,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,2,4,2.75,Medium
+TX-00155,Entsorgung Sued GmbH,5,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,4,2.85,Medium
+TX-00156,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00157,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00158,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,2,1,2.75,Medium
+TX-00159,Semisource Asia,1,supplier_specific,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,3,1,3,1,1,1,1.85,High
+TX-00160,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00161,Rhein Solvents,1,supplier_specific,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,3,1,1,2.45,Medium
+TX-00162,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,2,1,1.9,High
+TX-00163,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00164,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,1,2.65,Medium
+TX-00165,Ruecknahme Service,12,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,1,2.2,Medium
+TX-00166,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00167,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00168,Sap Se,4,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,2,1,1.5,High
+TX-00169,Dell Technologies,2,supplier_specific,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,1,1,1,2.25,Medium
+TX-00170,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00171,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00172,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,2,1,1.8,High
+TX-00173,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00174,Allianz Versicherung,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,1,1.5,High
+TX-00175,Product Use Modelling,11,unresolved,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,2,1,3.0,Medium
+TX-00176,Lufthansa,6,activity_based,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00177,Zeitarbeit Rhein,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,1,1.4,High
+TX-00178,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00179,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00180,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,3,1,1,2.2,Medium
+TX-00181,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00182,KUPFERWERKE SUED GmbH,1,supplier_specific,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,2,1,2.25,Medium
+TX-00183,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00184,Product Use Modelling,11,unresolved,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,1,1,2.9,Medium
+TX-00185,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00186,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00187,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00188,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00189,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00190,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,2,1,2.95,Medium
+TX-00191,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00192,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00193,Hr Mobility Survey,7,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,2,1,1,1,3,1,1,3,1.4,High
+TX-00194,Ruecknahme Service,12,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00195,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00196,Semisource Asia,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,2,1,1,1,3,1,1,1,1.3,High
+TX-00197,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00198,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00199,Praezision CNC Technik,1,unresolved,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,1,4,4,1,3,3,2,1,3.05,Medium
+TX-00200,Dell Tech,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00201,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00202,Stadtwerke Energie,3,unresolved,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,4,2.85,Medium
+TX-00203,TUV Pruefzentrum,1,supplier_specific,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,3,1,1,2.45,Medium
+TX-00204,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00205,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00206,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00207,McKinsey Deutschland,1,supplier_specific,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00208,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00209,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,3,1,2,1,1,1,2.35,Medium
+TX-00210,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00211,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,2,1,2.85,Medium
+TX-00212,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00213,Spedition Brenner Gmbh,4,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,1,1,2.5,Medium
+TX-00214,Aluminum Rheintal AG,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,2,1,1,1,3,1,2,1,1.4,High
+TX-00215,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00216,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00217,Hr Mobility Survey,7,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,1,1.5,High
+TX-00218,Lohnfertigung Partner,10,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00219,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,2,1,2.65,Medium
+TX-00220,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00221,Beteiligung Holding,15,unresolved,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,4,4,4,1,3,4,3,1,3.55,Low
+TX-00222,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00223,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00224,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00225,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00226,Db,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00227,CloudHost EU,1,supplier_specific,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,2,4,4,1,3,1,1,1,2.05,Medium
+TX-00228,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00229,Hr Mobility Survey,7,unresolved,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,3,1,1,3.0,Medium
+TX-00230,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00231,Maersk,4,supplier_specific,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,3,2.0,High
+TX-00232,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00233,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,2,1,2.85,Medium
+TX-00234,Rail Cargo Europe,4,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,3,1.5,High
+TX-00235,Aluminum Rheintal AG,1,supplier_specific,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00236,Ruecknahme Service,12,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,1,2.2,Medium
+TX-00237,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00238,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00239,Hr Mobility Survey,7,supplier_specific,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,2,3,3,1,3,3,1,3,2.1,Medium
+TX-00240,Sap Se,1,supplier_specific,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,4,2.3,Medium
+TX-00241,Lackfabrik Weber,1,unresolved,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,4,4,4,1,3,1,2,1,3.15,Medium
+TX-00242,Cloudhost,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00243,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00244,Marriott Hotels,6,activity_based,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00245,Galvanik Partner,1,supplier_specific,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,2,4,4,1,3,1,1,1,2.05,Medium
+TX-00246,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,3,1,1,2.0,High
+TX-00247,Maersk Line,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,4,2.15,Medium
+TX-00248,Airgas Industrie,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,1,1.4,High
+TX-00249,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,4,1,1,2.85,Medium
+TX-00250,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00251,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00252,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00253,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00254,Praezision CNC Technik,1,supplier_specific,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00255,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00256,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00257,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00258,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00259,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00260,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00261,Vermietung Technik,13,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,1,1.4,High
+TX-00262,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00263,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,4,1,1,2.85,Medium
+TX-00264,Cellpower,1,unresolved,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,1,4,4,1,3,1,3,1,2.95,Medium
+TX-00265,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00266,KUPFERWERKE SUED GmbH,1,supplier_specific,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,2,4,4,1,3,1,1,1,2.05,Medium
+TX-00267,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00268,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00269,Semisource Asia,1,supplier_specific,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,3,1,3,1,2,1,2.15,Medium
+TX-00270,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00271,Dell Tech,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00272,Marriott Hotels,6,activity_based,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00273,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,1,2.65,Medium
+TX-00274,Lohnfertigung Partner,10,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00275,Telekom Business,1,supplier_specific,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,2,4,4,1,3,1,1,1,2.05,Medium
+TX-00276,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00277,Marriott Hotels,6,unresolved,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,1,1,1,2.8,Medium
+TX-00278,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00279,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00280,Ruecknahme Service,12,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,1,2.2,Medium
+TX-00281,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00282,Lohnfertigung Partner,10,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,1,1.5,High
+TX-00283,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00284,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00285,Telekom Business,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,1,1.4,High
+TX-00286,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00287,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00288,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00289,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00290,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00291,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00292,DHL EXPRESS GmbH,4,unresolved,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,1,1,2.9,Medium
+TX-00293,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00294,CellPower Batterien,1,supplier_specific,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00295,Hr Mobility Survey,7,unresolved,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,3,1,1,3.0,Medium
+TX-00296,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00297,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00298,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,4,1,1,2.75,Medium
+TX-00299,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00300,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00301,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00302,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00303,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00304,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00305,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00306,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00307,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00308,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00309,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,2,1,3.15,Medium
+TX-00310,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,3,1,1,1.9,High
+TX-00311,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,3,1,2,1,1,1,2.35,Medium
+TX-00312,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00313,Hr Mobility Survey,7,unresolved,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,1,1,2.9,Medium
+TX-00314,Product Use Modelling,11,unresolved,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,1,1,2.9,Medium
+TX-00315,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00316,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00317,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00318,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00319,Dell Technologies,2,supplier_specific,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,1,1,1,2.25,Medium
+TX-00320,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00321,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00322,Rhein Solvents,1,supplier_specific,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00323,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00324,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00325,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,3,1,1,1.9,High
+TX-00326,Deutsche Bahn,6,unresolved,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00327,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,1,1,3.05,Medium
+TX-00328,Rhein Solvents,1,supplier_specific,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00329,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00330,Rail Cargo Europe,4,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,2,1,1,1,3,1,1,3,1.4,High
+TX-00331,Lackfabrik Weber,1,unresolved,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00332,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00333,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,1,4,3.2,Medium
+TX-00334,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00335,Nordic P.C.B. AB,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,1,1,1,1,3,1,1,1,1.2,High
+TX-00336,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00337,Maersk,4,supplier_specific,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,3,2.0,High
+TX-00338,CellPower Batterien,1,unresolved,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,3,1,3.15,Medium
+TX-00339,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,1,1,3.05,Medium
+TX-00340,Maersk Line,4,supplier_specific,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,1,1.9,High
+TX-00341,Semisource Asia,1,unresolved,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,4,4,3,1,3,1,4,1,3.25,Low
+TX-00342,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00343,Product Use Modelling,11,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,3,1.6,High
+TX-00344,Kundenlogistik West,9,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,1,1.4,High
+TX-00345,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00346,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00347,Allianz Versicherung,1,supplier_specific,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00348,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00349,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00350,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00351,KANZLEI HOFFMANN Rechtsanwalt,1,supplier_specific,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,2,4,4,1,3,1,1,1,2.05,Medium
+TX-00352,McKinsey Deutschland,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,1,1,1,1,3,1,1,1,1.2,High
+TX-00353,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00354,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00355,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00356,Kundenlogistik West,9,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,1,2,1,2.9,Medium
+TX-00357,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00358,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00359,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00360,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,2,1,2.2,Medium
+TX-00361,Kanzlei Hoffmann,1,supplier_specific,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00362,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00363,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00364,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00365,Reinigung Service Plus,1,unresolved,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00366,Cellpower,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00367,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00368,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00369,Kundenlogistik West,9,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00370,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,3,1,2,1,1,1,2.35,Medium
+TX-00371,Giesserei Ostwald,1,supplier_specific,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00372,Entsorgung Sued GmbH,5,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00373,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00374,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00375,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00376,Deutsche Bahn,6,unresolved,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00377,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00378,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00379,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00380,Rail Cargo Europe,4,supplier_specific,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,1,1.9,High
+TX-00381,DHL EXPRESS GmbH,4,unresolved,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,2,1,3.0,Medium
+TX-00382,Deutsche Bahn,6,unresolved,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00383,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00384,Deutsche Bahn,6,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,3,1.6,High
+TX-00385,Cloudhost,1,unresolved,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00386,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00387,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00388,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,1,2.55,Medium
+TX-00389,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00390,Maschinenbau Kessler Ag,9,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,1,1,1,1,3,1,1,1,1.2,High
+TX-00391,TUV Pruefzentrum,1,supplier_specific,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,3,1,1,2.15,Medium
+TX-00392,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00393,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00394,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00395,Stadtwerke Energie,3,unresolved,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,2,3,3,1,3,1,1,1,2.6,Medium
+TX-00396,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,1,1,3.05,Medium
+TX-00397,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00398,DHL EXPRESS GmbH,4,unresolved,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,1,1,2.9,Medium
+TX-00399,Lufthansa,6,activity_based,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,4,2.15,Medium
+TX-00400,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00401,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00402,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00403,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,2,1,2.65,Medium
+TX-00404,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00405,Semisource Asia,1,supplier_specific,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,3,1,3,1,1,4,2.2,Medium
+TX-00406,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,2,1,2.65,Medium
+TX-00407,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00408,Maersk Line,4,unresolved,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,2,3,3,1,3,1,1,1,2.6,Medium
+TX-00409,Entsorgung Sued GmbH,5,supplier_specific,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,4,3,3,1,3,1,2,3,2.2,Medium
+TX-00410,Airgas Industrie,1,supplier_specific,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,1,1,1,2.25,Medium
+TX-00411,KANZLEI HOFFMANN Rechtsanwalt,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,2,1,1.5,High
+TX-00412,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00413,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00414,Tuev Pruefzentrum,1,supplier_specific,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00415,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00416,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00417,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00418,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00419,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00420,Franchise Partner Nord,14,unresolved,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,4,2,1,3.35,Low
+TX-00421,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,3,1,2.85,Medium
+TX-00422,Marriott Hotels,6,unresolved,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00423,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,1,2.55,Medium
+TX-00424,Vermietung Technik,13,supplier_specific,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,4,1,1,2.45,Medium
+TX-00425,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00426,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00427,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00428,Hr Mobility Survey,7,unresolved,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,2,3,3,1,3,3,1,1,2.8,Medium
+TX-00429,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,4,2.9,Medium
+TX-00430,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00431,Siemens Elektrotechnik,2,supplier_specific,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00432,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00433,Kundenlogistik West,9,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,1,1,1,1,3,1,2,3,1.4,High
+TX-00434,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00435,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00436,Lufthansa,6,activity_based,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00437,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00438,Spedition Brenner Gmbh,4,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00439,Giesserei Ostwald,1,supplier_specific,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00440,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00441,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00442,Dell Tech,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00443,Maersk,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00444,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00445,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00446,Maersk Line,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00447,CloudHost EU,1,supplier_specific,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00448,Cellpower,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00449,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00450,Product Use Modelling,11,unresolved,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,3,1,1,3.0,Medium
+TX-00451,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00452,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00453,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00454,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00455,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,2,1,2.85,Medium
+TX-00456,Stahlwerk Nord Gmbh,1,supplier_specific,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,2,4,4,1,3,1,1,1,2.05,Medium
+TX-00457,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00458,Kundenlogistik West,9,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00459,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00460,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00461,Entsorgung Sued GmbH,5,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00462,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,1,2.55,Medium
+TX-00463,Polychem Benelux B.V,,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,2,1,1.6,High
+TX-00464,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,3,1,2,1,1,1,2.65,Medium
+TX-00465,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00466,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00467,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00468,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00469,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00470,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00471,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00472,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,1,2.65,Medium
+TX-00473,Verpackung Rhein GmbH,1,supplier_specific,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,4,2.3,Medium
+TX-00474,Dell Tech,2,supplier_specific,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00475,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00476,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00477,Ruecknahme Service,12,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,4,1,1,3.0,Medium
+TX-00478,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00479,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00480,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00481,Maersk,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00482,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,2,1,2.0,High
+TX-00483,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00484,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,2,1,2.0,High
+TX-00485,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00486,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00487,Stadtwerke Energie,3,unresolved,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00488,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00489,Spedition Brenner Gmbh,4,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,2,3,3,1,3,1,2,1,2.7,Medium
+TX-00490,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00491,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00492,Kundenlogistik West,9,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00493,Aluminum Rheintal AG,1,supplier_specific,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,1,1,1,1.95,High
+TX-00494,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00495,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00496,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00497,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00498,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,1,2.55,Medium
+TX-00499,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00500,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00501,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00502,Maersk,4,unresolved,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,2,3,3,1,3,1,1,1,2.6,Medium
+TX-00503,Lohnfertigung Partner,10,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00504,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00505,Cloudhost,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00506,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,1,2,4,3.05,Medium
+TX-00507,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00508,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00509,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00510,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,4,3.0,Medium
+TX-00511,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00512,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00513,TUV Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00514,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00515,Verpackung Rhein GmbH,1,supplier_specific,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00516,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00517,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,4,3.1,Medium
+TX-00518,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,4,2.6,Medium
+TX-00519,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00520,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00521,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00522,Galvanik Partner,1,supplier_specific,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00523,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00524,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00525,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,3,1,1,2.2,Medium
+TX-00526,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,1,1,3.05,Medium
+TX-00527,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00528,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00529,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00530,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00531,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00532,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00533,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00534,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00535,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00536,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00537,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00538,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,2,1,2.65,Medium
+TX-00539,Giesserei Ostwald,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,1,1.5,High
+TX-00540,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,1,2.65,Medium
+TX-00541,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00542,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00543,Maersk,4,unresolved,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,1,1,2.5,Medium
+TX-00544,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00545,Maersk Line,4,unresolved,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00546,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00547,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00548,CellPower Batterien,1,supplier_specific,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00549,Marriott Hotels,6,activity_based,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00550,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00551,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00552,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00553,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,2,1,2.6,Medium
+TX-00554,Lufthansa,6,activity_based,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,4,2.15,Medium
+TX-00555,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,4,1,1,2.75,Medium
+TX-00556,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00557,Telekom Business,1,unresolved,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00558,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00559,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00560,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00561,Deutsche Bahn,6,unresolved,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00562,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00563,Marriott Hotels,6,unresolved,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,1,1,1,2.8,Medium
+TX-00564,Siemens Elektrotechnik,2,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,1,1.5,High
+TX-00565,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00566,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,2,1,2.8,Medium
+TX-00567,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00568,Telekom Business,1,supplier_specific,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00569,Rail Cargo Europe,4,supplier_specific,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,2,3,2.1,Medium
+TX-00570,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00571,TUV Pruefzentrum,1,supplier_specific,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,3,1,1,2.45,Medium
+TX-00572,Kanzlei Hoffmann,1,supplier_specific,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,1,1,1,1.95,High
+TX-00573,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00574,Lohnfertigung Partner,10,unresolved,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,1,4,4,1,3,3,2,1,3.05,Medium
+TX-00575,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00576,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00577,Reinigung Service Plus,1,supplier_specific,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00578,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00579,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00580,WERTSTOFF RECYCLING GmbH,5,unresolved,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00581,Entsorgung Sued GmbH,5,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,3,1.5,High
+TX-00582,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00583,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00584,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00585,Db,6,unresolved,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00586,Spedition Brenner Gmbh,4,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,2,3,3,1,3,1,1,1,2.6,Medium
+TX-00587,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00588,Entsorgung Sued GmbH,5,supplier_specific,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,4,3,3,1,3,1,3,1,2.2,Medium
+TX-00589,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00590,Kundenlogistik West,9,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00591,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00592,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00593,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00594,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00595,Beteiligung Holding,15,unresolved,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,4,2,1,3.35,Low
+TX-00596,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00597,Siemens Elektrotechnik,2,supplier_specific,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00598,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00599,Logistikpark Mieter,8,unresolved,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,3,2,1,3.25,Low
+TX-00600,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00601,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00602,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00603,Ruecknahme Service,12,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,1,2.2,Medium
+TX-00604,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,4,2.9,Medium
+TX-00605,Logistikpark Mieter,8,supplier_specific,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,3,1,1,2.15,Medium
+TX-00606,DHL EXPRESS GmbH,4,supplier_specific,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,3,1,3,2.2,Medium
+TX-00607,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00608,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00609,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00610,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00611,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00612,Lufthansa,6,supplier_specific,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,4,3,3,1,3,1,1,1,2.0,High
+TX-00613,Cellpower,1,unresolved,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,3,1,3.15,Medium
+TX-00614,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00615,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00616,Dell Tech,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00617,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00618,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00619,Zeitarbeit Rhein,,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,2,1,1.6,High
+TX-00620,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00621,Zeitarbeit Rhein,1,unresolved,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,3,1,3.15,Medium
+TX-00622,Lufthansa,6,supplier_specific,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,1,1.9,High
+TX-00623,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00624,Telekom Business,1,supplier_specific,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00625,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,2,1,2.95,Medium
+TX-00626,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00627,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00628,WERTSTOFF RECYCLING GmbH,5,unresolved,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00629,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,2,1,2.95,Medium
+TX-00630,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00631,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00632,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00633,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00634,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,1,2.65,Medium
+TX-00635,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,5,2.65,Medium
+TX-00636,Marriott,6,activity_based,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00637,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,2,1,2.85,Medium
+TX-00638,Lufthansa,6,activity_based,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00639,Siemens Elektrotechnik,2,unresolved,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,3,2,1,3.25,Low
+TX-00640,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,2,1,2.95,Medium
+TX-00641,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00642,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00643,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00644,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00645,Product Use Modelling,11,unresolved,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,3,1,1,2.7,Medium
+TX-00646,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00647,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,2,1,1.8,High
+TX-00648,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00649,Maersk Line,4,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,2,1,1,1,3,1,1,3,1.4,High
+TX-00650,CloudHost EU,1,supplier_specific,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,4,2.3,Medium
+TX-00651,Deutsche Bahn,6,unresolved,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,1,1,2.5,Medium
+TX-00652,Db,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00653,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,2,1,2.55,Medium
+TX-00654,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00655,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00656,Zeitarbeit Rhein,1,supplier_specific,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,2,4,4,1,3,1,1,1,2.05,Medium
+TX-00657,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00658,Lohnfertigung Partner,10,supplier_specific,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,3,1,1,2.15,Medium
+TX-00659,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00660,KUPFERWERKE SUED GmbH,1,supplier_specific,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,1,2,4,2.5,Medium
+TX-00661,Lufthansa,6,activity_based,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00662,Hr Mobility Survey,7,unresolved,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,3,1,1,3.0,Medium
+TX-00663,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00664,McKinsey Deutschland,1,supplier_specific,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,3,1,2.35,Medium
+TX-00665,Cellpower,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00666,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00667,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,3,1,1,2.0,High
+TX-00668,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00669,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00670,Spedition Brenner Gmbh,4,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,2,1,2.8,Medium
+TX-00671,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00672,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,2,1,2.0,High
+TX-00673,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00674,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00675,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00676,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,2,1,2.1,Medium
+TX-00677,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00678,Airgas Industrie,1,unresolved,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00679,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,4,1,1,2.85,Medium
+TX-00680,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00681,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,3,1,2,1,1,1,2.35,Medium
+TX-00682,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00683,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00684,Lufthansa,6,activity_based,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00685,Maschinenbau Kessler Ag,2,unresolved,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,3,1,3.15,Medium
+TX-00686,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00687,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00688,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,2,1,3.05,Medium
+TX-00689,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00690,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,4,1,1,2.85,Medium
+TX-00691,Kundenlogistik West,9,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00692,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,3,1,1,2.2,Medium
+TX-00693,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00694,Dell Tech,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00695,Folientech GmbH,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,1,1.5,High
+TX-00696,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00697,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00698,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00699,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00700,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00701,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00702,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00703,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,2,4,2.7,Medium
+TX-00704,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00705,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00706,Product Use Modelling,11,unresolved,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,3,1,1,2.7,Medium
+TX-00707,Cellpower,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00708,Product Use Modelling,11,unresolved,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,3,1,1,2.9,Medium
+TX-00709,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00710,Spedition Brenner Gmbh,4,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,1,1,2.5,Medium
+TX-00711,Maersk,4,unresolved,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00712,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00713,Dell Tech,2,unresolved,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00714,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00715,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00716,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00717,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00718,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00719,Hr Mobility Survey,7,supplier_specific,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,3,2,3,2.3,Medium
+TX-00720,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00721,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00722,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00723,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00724,Stadtwerke Energie,3,activity_based,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,1,1.8,High
+TX-00725,Lackfabrik Weber,1,spend_based,EPA-325510,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00726,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00727,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00728,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00729,Rail Cargo Europe,4,unresolved,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00730,Stadtwerke Energie,3,supplier_specific,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,1,1.9,High
+TX-00731,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00732,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,1,2.65,Medium
+TX-00733,Stadtwerke Energie,3,supplier_specific,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,1,1.9,High
+TX-00734,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00735,Polychem Benelux B.V,1,spend_based,EPA-325211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00736,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00737,Entsorgung Sued GmbH,5,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00738,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,2,1,3.05,Medium
+TX-00739,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,4,2.6,Medium
+TX-00740,Kundenlogistik West,9,supplier_specific,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,1,3,3,1,3,1,1,3,1.8,High
+TX-00741,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00742,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00743,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00744,Franchise Partner Nord,14,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,4,1,1,1,3,1,1,1,1.5,High
+TX-00745,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00746,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00747,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00748,McKinsey Deutschland,,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,1,1,1,1,3,1,2,1,1.3,High
+TX-00749,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,4,1,1,2.85,Medium
+TX-00750,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,4,1,4,2.9,Medium
+TX-00751,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00752,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00753,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00754,Rail Cargo Europe,4,unresolved,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,1,1,2.5,Medium
+TX-00755,Vermietung Technik,13,unresolved,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,4,2,1,3.35,Low
+TX-00756,Marriott Hotels,6,unresolved,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00757,Franchise Partner Nord,14,unresolved,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,4,4,4,1,3,4,3,1,3.55,Low
+TX-00758,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,2,1,2.55,Medium
+TX-00759,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00760,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00761,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00762,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,2,1,2.0,High
+TX-00763,Marriott Hotels,6,activity_based,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00764,WERTSTOFF RECYCLING GmbH,5,unresolved,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,2,1,2.6,Medium
+TX-00765,Maersk Line,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,1,1,2.0,High
+TX-00766,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00767,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,1,1,1,2.8,Medium
+TX-00768,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,2,4,2.7,Medium
+TX-00769,Nordic P.C.B. AB,1,supplier_specific,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,1,1,1,2.25,Medium
+TX-00770,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,2,1,3.05,Medium
+TX-00771,Maschinenbau Kessler Ag,2,unresolved,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00772,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00773,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00774,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,1,2.55,Medium
+TX-00775,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00776,Cellpower,1,supplier_specific,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,1,1,1,2.25,Medium
+TX-00777,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00778,Telekom Business,1,spend_based,EPA-517311,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00779,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00780,Product Use Modelling,11,unresolved,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,3,1,1,2.7,Medium
+TX-00781,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00782,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00783,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00784,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00785,Marriott Hotels,6,unresolved,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,2,4,2.75,Medium
+TX-00786,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,3,1,2,1,1,1,2.65,Medium
+TX-00787,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00788,Sap Se,1,supplier_specific,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00789,Zeitarbeit Rhein,1,supplier_specific,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,2,4,4,1,3,1,1,1,2.05,Medium
+TX-00790,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00791,TUV Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00792,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00793,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,4,2.8,Medium
+TX-00794,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00795,Stadtwerke Energie,3,unresolved,DEFRA-ELEC-WTT-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00796,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00797,Vermietung Technik,13,spend_based,EPA-532111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00798,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00799,Maschinenbau Kessler Ag,2,unresolved,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00800,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00801,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00802,Reinigung Service Plus,1,supplier_specific,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00803,Lufthansa,6,unresolved,DEFRA-AIR-SH,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,4,3,3,1,3,1,2,1,2.9,Medium
+TX-00804,Marriott Hotels,6,supplier_specific,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,1,1,1.9,High
+TX-00805,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00806,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00807,KUPFERWERKE SUED GmbH,1,unresolved,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,2,4,4,1,3,1,3,1,3.05,Medium
+TX-00808,Kanzlei Hoffmann,1,supplier_specific,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00809,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00810,Dell Tech,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00811,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00812,Cloudhost,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00813,Product Use Modelling,11,activity_based,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00814,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00815,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00816,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00817,Ruecknahme Service,12,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,2,1,1,1,3,1,1,3,1.4,High
+TX-00818,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00819,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,2,1,2.95,Medium
+TX-00820,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00821,Entsorgung Sued GmbH,5,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,2,1,1.9,High
+TX-00822,Beteiligung Holding,15,spend_based,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,4,1,1,2.85,Medium
+TX-00823,Entsorgung Sued GmbH,5,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00824,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00825,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00826,Siemens Elektrotechnik,2,supplier_specific,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,3,1,1,2.35,Medium
+TX-00827,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00828,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00829,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,3,1,1,2.1,Medium
+TX-00830,Hr Mobility Survey,7,activity_based,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,3,1,1,2.0,High
+TX-00831,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00832,Sap Se,1,supplier_specific,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,2,1,2.25,Medium
+TX-00833,WERTSTOFF RECYCLING GmbH,5,supplier_specific,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,3,3,3,1,3,1,2,3,2.1,Medium
+TX-00834,Tuev Pruefzentrum,1,spend_based,EPA-541715,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00835,Dell Technologies,2,spend_based,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,2,1,2.85,Medium
+TX-00836,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00837,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00838,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00839,Marriott Hotels,6,activity_based,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,1,2,1,2.1,Medium
+TX-00840,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00841,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00842,Aluminum Rheintal AG,1,spend_based,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00843,CellPower Batterien,1,supplier_specific,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,1,2,1,2.05,Medium
+TX-00844,Maschinenbau Kessler Ag,2,spend_based,EPA-333249,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00845,Ruecknahme Service,12,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,4,3,1,3.0,Medium
+TX-00846,Deutsche Bahn,6,unresolved,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,1,1,2.5,Medium
+TX-00847,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00848,Marriott Hotels,6,supplier_specific,DEFRA-HOTEL-DE,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,4,3,3,1,3,1,1,3,2.1,Medium
+TX-00849,Reinigung Service Plus,1,supplier_specific,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,1,1,1,1.95,High
+TX-00850,Ruecknahme Service,12,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,1,2.2,Medium
+TX-00851,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,1,2.55,Medium
+TX-00852,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00853,Product Use Modelling,11,supplier_specific,DEFRA-ELEC-GEN-UK,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,4,3,3,1,3,3,1,1,2.2,Medium
+TX-00854,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00855,Beteiligung Holding,15,supplier_specific,EPA-523920,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,4,1,1,2.25,Medium
+TX-00856,TUV Pruefzentrum,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,3,1,1,1,3,1,1,4,1.55,High
+TX-00857,KANZLEI HOFFMANN Rechtsanwalt,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,1,2.75,Medium
+TX-00858,Rhein Solvents,1,spend_based,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00859,Nordic P.C.B. AB,1,spend_based,EPA-334412,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00860,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,3,1,1,2.75,Medium
+TX-00861,Semisource Asia,1,unresolved,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,3,1,3,1,2,1,2.95,Medium
+TX-00862,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00863,Rhein Solvents,1,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,1,1,1,1,3,1,1,1,1.2,High
+TX-00864,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00865,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,4,1,1,2.95,Medium
+TX-00866,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00867,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00868,Kundenlogistik West,9,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00869,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,1,2.95,Medium
+TX-00870,Sap Se,1,spend_based,EPA-511210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00871,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00872,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,4,2.7,Medium
+TX-00873,Maersk Line,4,unresolved,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,1,1,1,2.7,Medium
+TX-00874,Spedition Brenner Gmbh,4,unresolved,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,1,3,3,1,3,1,1,1,2.5,Medium
+TX-00875,Ruecknahme Service,12,unresolved,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,unresolved,5,3,3,3,1,3,4,1,1,3.0,Medium
+TX-00876,KUPFERWERKE SUED GmbH,1,spend_based,EPA-331420,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00877,Schrauben Mueller Ohg,1,spend_based,EPA-332722,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00878,Folientech GmbH,1,spend_based,EPA-326112,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00879,Zeitarbeit Rhein,1,spend_based,EPA-561320,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00880,Cellpower,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00881,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,1,1,1,2.45,Medium
+TX-00882,Reinigung Service Plus,1,spend_based,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,2,1,2.65,Medium
+TX-00883,Franchise Partner Nord,14,spend_based,EPA-531120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,4,1,1,3.05,Medium
+TX-00884,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,3,1,2,1,1,1,2.65,Medium
+TX-00885,Verpackung Rhein GmbH,1,unresolved,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,1,2,1,3.05,Medium
+TX-00886,Ruecknahme Service,12,activity_based,DEFRA-WASTE-LF,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,1,2.2,Medium
+TX-00887,Giesserei Ostwald,1,spend_based,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,1,2.85,Medium
+TX-00888,Deutsche Bahn,6,supplier_specific,SUPPLIER-SPECIFIC,Supplier-reported,primary,1,2,1,1,1,3,1,1,3,1.4,High
+TX-00889,Hr Mobility Survey,7,supplier_specific,DEFRA-COMMUTE-CAR,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,primary,1,4,3,3,1,3,3,1,1,2.2,Medium
+TX-00890,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00891,Allianz Versicherung,1,spend_based,EPA-524126,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00892,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,1,1,1,1.9,High
+TX-00893,Praezision CNC Technik,1,unresolved,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,3,4,4,1,3,3,3,1,3.35,Low
+TX-00894,Airgas Industrie,1,spend_based,EPA-325120,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00895,Giesserei Ostwald,1,unresolved,EPA-331523,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",unresolved,5,2,4,4,1,3,3,3,1,3.25,Low
+TX-00896,DHL EXPRESS GmbH,4,activity_based,DEFRA-FRT-VAN,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,4,3,3,1,1,3,1,1,2.2,Medium
+TX-00897,CloudHost EU,1,spend_based,EPA-518210,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,1,2.65,Medium
+TX-00898,Verpackung Rhein GmbH,1,spend_based,EPA-322211,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,1,1,1,2.75,Medium
+TX-00899,Dell Technologies,2,supplier_specific,EPA-334111,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,1,2.15,Medium
+TX-00900,WERTSTOFF RECYCLING GmbH,5,activity_based,DEFRA-WASTE-REC,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,1,1.7,High
+TX-00901,Lohnfertigung Partner,10,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,1,4,4,1,2,3,1,5,2.85,Medium
+TX-00902,Reinigung Service Plus,1,supplier_specific,EPA-561720,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,1,4,4,1,3,1,1,5,2.15,Medium
+TX-00903,Aluminum Rheintal AG,1,supplier_specific,EPA-331313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,3,4,4,1,3,1,1,5,2.35,Medium
+TX-00904,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,5,3.15,Medium
+TX-00905,Maersk Line,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,5,1.9,High
+TX-00906,Siemens Elektrotechnik,2,spend_based,EPA-335313,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,5,3.05,Medium
+TX-00907,Deutsche Bahn,6,activity_based,DEFRA-RAIL-PAX,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,1,5,2.0,High
+TX-00908,Cellpower,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,5,2.85,Medium
+TX-00909,Kanzlei Hoffmann,1,spend_based,EPA-541110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,2,5,2.95,Medium
+TX-00910,Galvanik Partner,1,spend_based,EPA-332813,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,5,2.85,Medium
+TX-00911,Praezision CNC Technik,1,spend_based,EPA-332710,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,4,4,4,1,2,3,1,5,3.15,Medium
+TX-00912,CellPower Batterien,1,spend_based,EPA-335911,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,5,2.85,Medium
+TX-00913,Rail Cargo Europe,4,activity_based,DEFRA-FRT-RAIL,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,2,3,3,1,1,1,2,5,2.1,Medium
+TX-00914,Logistikpark Mieter,8,spend_based,EPA-493110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,3,1,5,3.05,Medium
+TX-00915,Semisource Asia,1,spend_based,EPA-334413,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,3,1,2,1,1,5,2.75,Medium
+TX-00916,McKinsey Deutschland,1,spend_based,EPA-541611,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,3,4,4,1,2,1,1,5,2.85,Medium
+TX-00917,Rhein Solvents,1,supplier_specific,EPA-325199,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",primary,1,4,4,4,1,3,3,1,5,2.65,Medium
+TX-00918,Maersk,4,activity_based,DEFRA-FRT-SEA,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,1,3,3,1,1,1,1,5,1.9,High
+TX-00919,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00920,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00921,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00922,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00923,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00924,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00925,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00926,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00927,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00928,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00929,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00930,Spedition Brenner Gmbh,4,activity_based,DEFRA-FRT-HGV,UK Government GHG Conversion Factors for Company Reporting (DESNZ/Defra) 2024,secondary,2,3,3,3,1,1,4,1,4,2.35,Medium
+TX-00931,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00932,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00933,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00934,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00935,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium
+TX-00936,Stahlwerk Nord Gmbh,1,spend_based,EPA-331110,"EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, USD2022, AR5)",secondary,4,2,4,4,1,2,1,1,1,2.55,Medium

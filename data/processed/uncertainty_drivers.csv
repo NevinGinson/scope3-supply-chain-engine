@@ -1,0 +1,13 @@
+transaction_id,supplier_name,scope3_category,calculation_method,emissions_kgco2e,rsd,absolute_uncertainty_kgco2e
+TX-00194,Ruecknahme Service,12,activity_based,19586407.5,0.9,17627766.75
+TX-00850,Ruecknahme Service,12,activity_based,12032751.540000001,0.9,10829476.386000002
+TX-00236,Ruecknahme Service,12,activity_based,10730391.0,0.9,9657351.9
+TX-00672,Entsorgung Sued GmbH,5,activity_based,23340959.880000003,0.3,7002287.964000001
+TX-00747,Entsorgung Sued GmbH,5,activity_based,19370920.380000003,0.3,5811276.114000001
+TX-00350,Entsorgung Sued GmbH,5,activity_based,17975471.28,0.3,5392641.384000001
+TX-00280,Ruecknahme Service,12,activity_based,5515321.32,0.9,4963789.188
+TX-00762,Entsorgung Sued GmbH,5,activity_based,16450940.940000001,0.3,4935282.282000001
+TX-00357,Entsorgung Sued GmbH,5,activity_based,15242665.500000002,0.3,4572799.65
+TX-00603,Ruecknahme Service,12,activity_based,2095020.1800000002,0.9,1885518.1620000002
+TX-00165,Ruecknahme Service,12,activity_based,1881995.1,0.9,1693795.59
+TX-00886,Ruecknahme Service,12,activity_based,1143090.0,0.9,1028781.0

@@ -1,0 +1,66 @@
+internal_category,purchase_description_keywords,scope3_category,factor_id,factor_source,preferred_method,fallback_method,mapping_confidence,mapping_note
+RAW_METALS,steel;stahl;billet;coil;rebar,1,EPA-331110,EPA,spend,spend,high,Iron & steel mills
+RAW_METALS,aluminium;aluminum;alu ingot,1,EPA-331313,EPA,spend,spend,high,Primary aluminium
+RAW_METALS,copper;kupfer;cu wire,1,EPA-331420,EPA,spend,spend,high,Copper rolling
+RAW_CHEM,resin;polymer;polypropylene;granulate,1,EPA-325211,EPA,spend,spend,high,Plastics resin
+RAW_CHEM,solvent;organic chemical;acetone,1,EPA-325199,EPA,spend,spend,medium,Basic organic chemicals
+RAW_CHEM,industrial gas;nitrogen;argon;oxygen,1,EPA-325120,EPA,spend,spend,high,Industrial gas
+RAW_CHEM,paint;coating;lacquer;lack,1,EPA-325510,EPA,spend,spend,high,Paint & coating
+RAW_CHEM,adhesive;glue;kleber,1,EPA-325520,EPA,spend,spend,high,Adhesives
+RAW_MINERAL,cement;zement,1,EPA-327310,EPA,spend,spend,high,Cement - very high intensity
+RAW_MINERAL,concrete;beton;ready-mix,1,EPA-327320,EPA,spend,spend,high,Ready-mix concrete
+COMPONENTS,casting;die-cast;guss,1,EPA-331523,EPA,spend,spend,medium,Die-casting foundries
+COMPONENTS,machined part;cnc;machining,1,EPA-332710,EPA,spend,spend,medium,Machine shops
+COMPONENTS,plating;anodis;anodiz;galvan,1,EPA-332813,EPA,spend,spend,high,Surface treatment
+COMPONENTS,fastener;bolt;screw;schraube,1,EPA-332722,EPA,spend,spend,high,Fasteners
+COMPONENTS,pcb;printed circuit;leiterplatte,1,EPA-334412,EPA,spend,spend,high,Bare PCB
+COMPONENTS,semiconductor;chip;mcu,1,EPA-334413,EPA,spend,spend,high,Semiconductors
+COMPONENTS,battery;akku;zelle,1,EPA-335911,EPA,spend,spend,high,Storage battery
+COMPONENTS,motor;generator,1,EPA-335312,EPA,spend,spend,medium,Motors
+COMPONENTS,vehicle part;bracket;suspension,1,EPA-336390,EPA,spend,spend,medium,Other vehicle parts
+PACKAGING,carton;corrugated;karton;box,1,EPA-322211,EPA,spend,spend,high,Corrugated box
+PACKAGING,film;shrink;folie;stretch,1,EPA-326112,EPA,spend,spend,high,Packaging film
+PACKAGING,paper;papier,1,EPA-322121,EPA,spend,spend,medium,Paper mills
+SERVICES_PRO,consult;beratung;advisory,1,EPA-541611,EPA,spend,spend,high,Management consulting
+SERVICES_PRO,legal;rechtsanwalt;law,1,EPA-541110,EPA,spend,spend,high,Legal services
+SERVICES_PRO,engineering;ingenieur;design service,1,EPA-541330,EPA,spend,spend,high,Engineering services
+SERVICES_PRO,audit;testing;labor;laboratory,1,EPA-541715,EPA,spend,spend,medium,R&D/testing proxy
+SERVICES_IT,software;lizenz;licence;saas;subscription,1,EPA-511210,EPA,spend,spend,high,Software publishers
+SERVICES_IT,cloud;hosting;data cent;rechenzentrum,1,EPA-518210,EPA,spend,spend,high,Data processing/hosting
+SERVICES_IT,telecom;mobilfunk;internet,1,EPA-517311,EPA,spend,spend,high,Telecom
+SERVICES_IT,it service;systemhaus;programming,1,EPA-541511,EPA,spend,spend,medium,IT services
+SERVICES_FAC,cleaning;reinigung;janitor,1,EPA-561720,EPA,spend,spend,high,Janitorial
+SERVICES_FAC,maintenance;wartung;repair,1,EPA-811310,EPA,spend,spend,medium,Machinery repair
+SERVICES_HR,temp staff;zeitarbeit;agency staff,1,EPA-561320,EPA,spend,spend,high,Temporary help
+SERVICES_INS,insurance;versicherung,1,EPA-524126,EPA,spend,spend,high,P&C insurance
+CAPEX_IT,laptop;notebook;desktop;workstation;server,2,EPA-334111,EPA,spend,spend,high,CAPITAL GOODS not cat 1
+CAPEX_IT,storage array;san;nas,2,EPA-334112,EPA,spend,spend,high,Capital goods - storage
+CAPEX_MACHINE,cnc machine;production line;press;anlage,2,EPA-333249,EPA,spend,spend,high,Capital goods - machinery
+CAPEX_MACHINE,forklift;construction machine;bagger,2,EPA-333120,EPA,spend,spend,high,Capital goods
+CAPEX_ELEC,switchgear;transformer;schaltanlage,2,EPA-335313,EPA,spend,spend,medium,Capital goods - electrical
+CAPEX_VEHICLE,company car;fleet vehicle;firmenwagen,2,EPA-336111,EPA,spend,spend,high,Capital goods - vehicles
+ENERGY_UPSTREAM,electricity wtt;grid losses;t&d,3,DEFRA-ELEC-WTT-UK,DEFRA,activity,spend,high,Cat 3 ONLY not Scope 2
+ENERGY_UPSTREAM,gas wtt;natural gas upstream,3,DEFRA-GAS-WTT,DEFRA,activity,spend,high,Cat 3 well-to-tank
+ENERGY_UPSTREAM,diesel wtt;fuel upstream,3,DEFRA-DIESEL-WTT,DEFRA,activity,spend,high,Cat 3 well-to-tank
+FREIGHT_IN,inbound freight;road haulage;spedition;lkw,4,DEFRA-FRT-HGV,DEFRA,activity,spend,high,Upstream transport
+FREIGHT_IN,rail freight;bahnfracht,4,DEFRA-FRT-RAIL,DEFRA,activity,spend,high,Upstream transport
+FREIGHT_IN,sea freight;container;seefracht,4,DEFRA-FRT-SEA,DEFRA,activity,spend,high,Upstream transport
+FREIGHT_IN,air freight;luftfracht,4,DEFRA-FRT-AIR,DEFRA,activity,spend,high,Upstream transport
+FREIGHT_IN,courier;express;paket,4,DEFRA-FRT-VAN,DEFRA,activity,spend,medium,Courier - van basis
+WASTE,waste;abfall;entsorgung;landfill,5,DEFRA-WASTE-LF,DEFRA,activity,spend,high,Waste in operations
+WASTE,recycling;wertstoff,5,DEFRA-WASTE-REC,DEFRA,activity,spend,high,Recycling
+WASTE,hazardous waste;sondermuell,5,DEFRA-WASTE-HAZ,DEFRA,activity,spend,low,PROXY - flagged
+TRAVEL,flight;flug;airline;air travel,6,DEFRA-AIR-SH,DEFRA,activity,spend,high,Business travel
+TRAVEL,hotel;uebernachtung;accommodation,6,DEFRA-HOTEL-DE,DEFRA,activity,spend,high,Business travel
+TRAVEL,rail travel;bahn;train ticket,6,DEFRA-RAIL-PAX,DEFRA,activity,spend,high,Business travel
+TRAVEL,car rental;mietwagen,6,DEFRA-CAR-AVG,DEFRA,activity,spend,medium,Business travel
+COMMUTING,commuting;pendler;employee travel survey,7,DEFRA-COMMUTE-CAR,DEFRA,activity,spend,medium,Employee commuting
+LEASED_UP,leased warehouse;lager miete;upstream lease,8,EPA-493110,EPA,spend,spend,medium,Upstream leased assets
+LEASED_UP,leased office;buero miete,8,EPA-531120,EPA,spend,spend,medium,Upstream leased assets
+FREIGHT_OUT,customer delivery;outbound;kundenlieferung,9,DEFRA-FRT-HGV,DEFRA,activity,spend,high,DOWNSTREAM not cat 4
+PROCESSING,contract processing;lohnfertigung;toll processing,10,EPA-332710,EPA,spend,spend,medium,Processing of sold products
+USE_PHASE,product electricity use;use phase,11,DEFRA-ELEC-GEN-UK,DEFRA,activity,spend,medium,Use of sold products
+EOL,product disposal;end of life;ruecknahme,12,DEFRA-WASTE-LF,DEFRA,activity,spend,low,EoL of sold products
+LEASED_DOWN,leased equipment out;vermietung,13,EPA-532111,EPA,spend,spend,low,Downstream leased assets
+FRANCHISE,franchise;franchisenehmer,14,EPA-531120,EPA,spend,spend,low,Franchises
+INVESTMENT,investment;beteiligung;portfolio,15,EPA-523920,EPA,spend,spend,low,Investments - PCAF preferred

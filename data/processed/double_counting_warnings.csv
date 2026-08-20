@@ -1,0 +1,177 @@
+detail,emissions_at_risk_kgco2e,invoice_id,scope3_category,severity,supplier_name,transaction_id,warning_type
+Invoice INV-457806 appears 2x (first: TX-00021). Counting both double-counts these emissions.,21006.828469152,INV-457806,10,high,Lohnfertigung Partner,TX-00901,duplicate_invoice
+Invoice INV-886931 appears 2x (first: TX-00022). Counting both double-counts these emissions.,1789.7548687750002,INV-886931,1,high,KANZLEI HOFFMANN Rechtsanwalt,TX-00635,duplicate_invoice
+Invoice INV-304607 appears 2x (first: TX-00093). Counting both double-counts these emissions.,938.4001273169602,INV-304607,1,high,Praezision CNC Technik,TX-00911,duplicate_invoice
+Invoice INV-260097 appears 2x (first: TX-00102). Counting both double-counts these emissions.,5517.806914723441,INV-260097,8,high,Logistikpark Mieter,TX-00914,duplicate_invoice
+Invoice INV-928278 appears 2x (first: TX-00143). Counting both double-counts these emissions.,432.133974,INV-928278,4,high,Maersk,TX-00918,duplicate_invoice
+Invoice INV-641975 appears 2x (first: TX-00144). Counting both double-counts these emissions.,24417.9,INV-641975,1,high,Aluminum Rheintal AG,TX-00903,duplicate_invoice
+Invoice INV-681489 appears 2x (first: TX-00161). Counting both double-counts these emissions.,2443.6,INV-681489,1,high,Rhein Solvents,TX-00917,duplicate_invoice
+Invoice INV-489227 appears 2x (first: TX-00162). Counting both double-counts these emissions.,1307.5565616,INV-489227,4,high,Rail Cargo Europe,TX-00913,duplicate_invoice
+Invoice INV-847251 appears 2x (first: TX-00189). Counting both double-counts these emissions.,1232.5647780000002,INV-847251,6,high,Deutsche Bahn,TX-00907,duplicate_invoice
+Invoice INV-199346 appears 2x (first: TX-00303). Counting both double-counts these emissions.,6745.2095763,INV-199346,1,high,McKinsey Deutschland,TX-00916,duplicate_invoice
+Invoice INV-399113 appears 2x (first: TX-00402). Counting both double-counts these emissions.,1990.2776879231997,INV-399113,2,high,Siemens Elektrotechnik,TX-00906,duplicate_invoice
+Invoice INV-106833 appears 2x (first: TX-00446). Counting both double-counts these emissions.,494.98959,INV-106833,4,high,Maersk Line,TX-00905,duplicate_invoice
+Invoice INV-498895 appears 2x (first: TX-00454). Counting both double-counts these emissions.,3821.186039498381,INV-498895,1,high,CellPower Batterien,TX-00912,duplicate_invoice
+Invoice INV-339192 appears 2x (first: TX-00498). Counting both double-counts these emissions.,15093.841507247998,INV-339192,1,high,Semisource Asia,TX-00915,duplicate_invoice
+Invoice INV-774141 appears 2x (first: TX-00615). Counting both double-counts these emissions.,21899.4229266816,INV-774141,1,high,Galvanik Partner,TX-00910,duplicate_invoice
+Invoice INV-232626 appears 2x (first: TX-00620). Counting both double-counts these emissions.,18477.016015641602,INV-232626,1,high,Praezision CNC Technik,TX-00904,duplicate_invoice
+Invoice INV-668977 appears 2x (first: TX-00633). Counting both double-counts these emissions.,1802.5742536401403,INV-668977,1,high,Kanzlei Hoffmann,TX-00909,duplicate_invoice
+Invoice INV-384010 appears 2x (first: TX-00707). Counting both double-counts these emissions.,14041.630676304581,INV-384010,1,high,Cellpower,TX-00908,duplicate_invoice
+Invoice INV-434134 appears 2x (first: TX-00849). Counting both double-counts these emissions.,4629.7,INV-434134,1,high,Reinigung Service Plus,TX-00902,duplicate_invoice
+"4 lines for the same supplier/category/month (2024-05). Check these are distinct purchases, not a re-booking.",2644.6388333183995,INV-398830,1,medium,Zeitarbeit Rhein,TX-00010,supplier_month_category_repeat
+"4 lines for the same supplier/category/month (2024-06). Check these are distinct purchases, not a re-booking.",5517.806914723441,INV-260097,8,medium,Logistikpark Mieter,TX-00102,supplier_month_category_repeat
+"5 lines for the same supplier/category/month (2024-03). Check these are distinct purchases, not a re-booking.",716.6377455,INV-612530,1,medium,Zeitarbeit Rhein,TX-00123,supplier_month_category_repeat
+"9 lines for the same supplier/category/month (2024-03). Check these are distinct purchases, not a re-booking.",76263.00720584887,INV-428429,1,medium,Stahlwerk Nord Gmbh,TX-00149,supplier_month_category_repeat
+"4 lines for the same supplier/category/month (2024-03). Check these are distinct purchases, not a re-booking.",9316.697443199999,INV-432918,1,medium,Schrauben Mueller Ohg,TX-00185,supplier_month_category_repeat
+"4 lines for the same supplier/category/month (2024-05). Check these are distinct purchases, not a re-booking.",,INV-657062,3,medium,Stadtwerke Energie,TX-00202,supplier_month_category_repeat
+"12 lines for the same supplier/category/month (2024-06). Check these are distinct purchases, not a re-booking.",771.12,INV-969500,4,medium,Spedition Brenner Gmbh,TX-00919,supplier_month_category_repeat
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,25934.7,INV-535970,4,high,Spedition Brenner Gmbh,TX-00018,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,61402.8,INV-678043,4,high,Spedition Brenner Gmbh,TX-00030,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,3914.0,INV-470037,6,high,Deutsche Bahn,TX-00063,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,10210.6,INV-435109,11,high,Product Use Modelling,TX-00125,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,4696.9,INV-988980,7,high,Hr Mobility Survey,TX-00193,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,22094.7,INV-686448,4,high,Maersk,TX-00231,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,6342.8,INV-465124,4,high,Rail Cargo Europe,TX-00234,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,16316.5,INV-812197,7,high,Hr Mobility Survey,TX-00239,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,653.2,INV-407804,4,high,Rail Cargo Europe,TX-00330,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,3503.5,INV-817953,4,high,Maersk,TX-00337,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,62769.0,INV-820540,11,high,Product Use Modelling,TX-00343,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,39046.2,INV-708934,6,high,Deutsche Bahn,TX-00384,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,2497.0,INV-320686,5,high,Entsorgung Sued GmbH,TX-00409,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,25178.4,INV-885663,9,high,Kundenlogistik West,TX-00433,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,16473.9,INV-513775,4,high,Rail Cargo Europe,TX-00569,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,7115.2,INV-662146,5,high,Entsorgung Sued GmbH,TX-00581,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,41076.0,INV-535696,4,high,DHL EXPRESS GmbH,TX-00606,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,2543.6,INV-131544,4,high,Maersk Line,TX-00649,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,21790.8,INV-742741,7,high,Hr Mobility Survey,TX-00719,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,49004.5,INV-987014,9,high,Kundenlogistik West,TX-00740,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,28669.0,INV-961216,12,high,Ruecknahme Service,TX-00817,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,17840.9,INV-716319,5,high,WERTSTOFF RECYCLING GmbH,TX-00833,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,14105.3,INV-773640,6,high,Marriott Hotels,TX-00848,mixed_method
+Supplier-reported emissions AND activity data both present. Only one method may be counted; engine used 'supplier_specific'.,7884.3,INV-204531,6,high,Deutsche Bahn,TX-00888,mixed_method
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,,INV-617904,5,medium,Entsorgung Sued GmbH,TX-00070,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,82997.21830399998,INV-881667,4,medium,DHL EXPRESS GmbH,TX-00084,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,425425.43787116004,INV-862538,1,medium,Aluminum Rheintal AG,TX-00088,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,,INV-725510,4,medium,Spedition Brenner Gmbh,TX-00154,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,,INV-541119,5,medium,Entsorgung Sued GmbH,TX-00155,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,19586407.5,INV-449472,12,medium,Ruecknahme Service,TX-00194,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,,INV-657062,3,medium,Stadtwerke Energie,TX-00202,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,22053.2,INV-850490,1,medium,Sap Se,TX-00240,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,357.20241000000004,INV-659383,4,medium,Maersk Line,TX-00247,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,4512.3696313344,INV-636073,15,medium,Beteiligung Holding,TX-00333,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,2989.1841659999995,INV-630205,6,medium,Lufthansa,TX-00399,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,21417.9,INV-982304,1,medium,Semisource Asia,TX-00405,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,6448.8066816,INV-505605,1,medium,Sap Se,TX-00429,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,37475.5987504128,INV-337212,1,medium,Folientech GmbH,TX-00459,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,3672.8,INV-587888,1,medium,Verpackung Rhein GmbH,TX-00473,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,,INV-962816,6,medium,Lufthansa,TX-00506,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,41010.90103971839,INV-746311,1,medium,Rhein Solvents,TX-00510,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,11191.920293152838,INV-718335,8,medium,Logistikpark Mieter,TX-00517,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,-7170.364233676801,INV-670147,1,medium,McKinsey Deutschland,TX-00518,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,5391.079773498161,INV-585679,1,medium,Nordic P.C.B. AB,TX-00519,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,5890.746528,INV-861165,6,medium,Lufthansa,TX-00554,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,6747.222259401599,INV-366366,1,medium,CellPower Batterien,TX-00582,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,4573.574598528,INV-644656,1,medium,McKinsey Deutschland,TX-00594,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,34516.749007180806,INV-957251,1,medium,CellPower Batterien,TX-00604,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,6269.40745365,INV-608581,1,medium,Polychem Benelux B.V,TX-00627,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,56964.2,INV-781444,1,medium,CloudHost EU,TX-00650,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,272779.8,INV-370340,1,medium,KUPFERWERKE SUED GmbH,TX-00660,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,93294.5939672256,INV-999652,1,medium,KUPFERWERKE SUED GmbH,TX-00703,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,5341.990582060799,INV-648793,2,medium,Dell Technologies,TX-00739,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,168.391399968,INV-777051,13,medium,Vermietung Technik,TX-00750,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,89610.52970514052,INV-576879,1,medium,Stahlwerk Nord Gmbh,TX-00753,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,-18787.63151772,INV-586119,1,medium,Galvanik Partner,TX-00768,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,3999.8203524863993,INV-604492,1,medium,McKinsey Deutschland,TX-00773,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,,INV-680343,6,medium,Marriott Hotels,TX-00785,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,6125.732130873599,INV-514736,1,medium,Nordic P.C.B. AB,TX-00793,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,2384.8,INV-916777,1,medium,TUV Pruefzentrum,TX-00856,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,4442.782983761459,INV-478742,1,medium,McKinsey Deutschland,TX-00872,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-969500,4,medium,Spedition Brenner Gmbh,TX-00919,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-416707,4,medium,Spedition Brenner Gmbh,TX-00920,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-586550,4,medium,Spedition Brenner Gmbh,TX-00921,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-906458,4,medium,Spedition Brenner Gmbh,TX-00922,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-225014,4,medium,Spedition Brenner Gmbh,TX-00923,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-352432,4,medium,Spedition Brenner Gmbh,TX-00924,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-525847,4,medium,Spedition Brenner Gmbh,TX-00925,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-320112,4,medium,Spedition Brenner Gmbh,TX-00926,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-974735,4,medium,Spedition Brenner Gmbh,TX-00927,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-332040,4,medium,Spedition Brenner Gmbh,TX-00928,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-959210,4,medium,Spedition Brenner Gmbh,TX-00929,freight_in_goods_price
+Freight may already be inside the supplier's goods price AND invoiced separately here (Cat 1 vs Cat 4 overlap).,771.12,INV-134620,4,medium,Spedition Brenner Gmbh,TX-00930,freight_in_goods_price
+"Ledger coded Cat 9, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",19288.333836403202,INV-666456,1,medium,Praezision CNC Technik,TX-00038,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 10. Miscategorisation risks counting the same activity in two categories.",22503.3589632,INV-162036,10,medium,Lohnfertigung Partner,TX-00069,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 15. Miscategorisation risks counting the same activity in two categories.",1256.9896350184802,INV-673108,15,medium,Beteiligung Holding,TX-00106,category_overlap
+"Ledger coded Cat 4, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",4990.234482719999,INV-613989,1,medium,Telekom Business,TX-00129,category_overlap
+"Ledger coded Cat 4, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",1003.86963279,INV-716225,1,medium,Zeitarbeit Rhein,TX-00152,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",18856.615977148722,INV-169348,1,medium,CellPower Batterien,TX-00187,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",2057.7672991199997,INV-258971,1,medium,KANZLEI HOFFMANN Rechtsanwalt,TX-00212,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 6. Miscategorisation risks counting the same activity in two categories.",1132.45056,INV-211222,6,medium,Deutsche Bahn,TX-00256,category_overlap
+"Ledger coded Cat 4, crosswalk says Cat 10. Miscategorisation risks counting the same activity in two categories.",19981.01917955236,INV-686523,10,medium,Lohnfertigung Partner,TX-00274,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",28143.628920630003,INV-207919,1,medium,Cellpower,TX-00366,category_overlap
+"Ledger coded Cat 9, crosswalk says Cat 2. Miscategorisation risks counting the same activity in two categories.",17047.925232,INV-761475,2,medium,Maschinenbau Kessler Ag,TX-00401,category_overlap
+"Ledger coded Cat 1, crosswalk says Cat 4. Miscategorisation risks counting the same activity in two categories.",3210.0333299999998,INV-843302,4,medium,Spedition Brenner Gmbh,TX-00413,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",3153.95408052549,INV-595780,1,medium,Allianz Versicherung,TX-00491,category_overlap
+"Ledger coded Cat 4, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",29428.3,INV-414932,1,medium,Galvanik Partner,TX-00522,category_overlap
+"Ledger coded Cat 4, crosswalk says Cat 6. Miscategorisation risks counting the same activity in two categories.",557225.73,INV-342163,6,medium,Marriott Hotels,TX-00549,category_overlap
+"Ledger coded Cat 9, crosswalk says Cat 6. Miscategorisation risks counting the same activity in two categories.",,INV-908283,6,medium,Lufthansa,TX-00553,category_overlap
+"Ledger coded Cat 4, crosswalk says Cat 6. Miscategorisation risks counting the same activity in two categories.",,INV-829744,6,medium,Lufthansa,TX-00566,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",76594.1142935808,INV-584405,1,medium,Airgas Industrie,TX-00575,category_overlap
+"Ledger coded Cat 1, crosswalk says Cat 13. Miscategorisation risks counting the same activity in two categories.",9035.391005234002,INV-382410,13,medium,Vermietung Technik,TX-00600,category_overlap
+"Ledger coded Cat 9, crosswalk says Cat 8. Miscategorisation risks counting the same activity in two categories.",25204.0,INV-654919,8,medium,Logistikpark Mieter,TX-00605,category_overlap
+"Ledger coded Cat 4, crosswalk says Cat 9. Miscategorisation risks counting the same activity in two categories.",553.88907,INV-650309,9,medium,Kundenlogistik West,TX-00618,cat4_cat9_confusion
+"Ledger coded Cat 9, crosswalk says Cat 4. Miscategorisation risks counting the same activity in two categories.",1907.04458,INV-922655,4,medium,DHL EXPRESS GmbH,TX-00692,cat4_cat9_confusion
+"Ledger coded Cat 9, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",3387.012876800001,INV-564328,1,medium,Sap Se,TX-00712,category_overlap
+"Ledger coded Cat 1, crosswalk says Cat 2. Miscategorisation risks counting the same activity in two categories.",82704.59924980799,INV-856486,2,medium,Maschinenbau Kessler Ag,TX-00751,category_overlap
+"Ledger coded Cat 9, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",40425.59602088127,INV-200790,1,medium,Airgas Industrie,TX-00760,category_overlap
+"Ledger coded Cat 2, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",12990.036683904002,INV-191062,1,medium,Airgas Industrie,TX-00800,category_overlap
+"Ledger coded Cat 9, crosswalk says Cat 1. Miscategorisation risks counting the same activity in two categories.",101842.97086135681,INV-506019,1,medium,KUPFERWERKE SUED GmbH,TX-00809,category_overlap
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-17635.48171576,INV-246757,1,low,Schrauben Mueller Ohg,TX-00080,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-2190.5225471999997,INV-415759,1,low,KANZLEI HOFFMANN Rechtsanwalt,TX-00086,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",661.0203779999999,INV-555292,7,low,Hr Mobility Survey,TX-00117,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",,INV-541119,5,low,Entsorgung Sued GmbH,TX-00155,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-2523.1728442752,INV-846172,1,low,Tuev Pruefzentrum,TX-00158,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-13005.3268503191,INV-759868,1,low,Polychem Benelux B.V,TX-00206,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",,INV-897392,4,low,Spedition Brenner Gmbh,TX-00213,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-1400.4993787461601,INV-154398,1,low,Giesserei Ostwald,TX-00276,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",13563.5,INV-805796,10,low,Lohnfertigung Partner,TX-00282,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",17782.877,INV-659102,4,low,DHL EXPRESS GmbH,TX-00310,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-23669.327816077905,INV-650472,2,low,Maschinenbau Kessler Ag,TX-00334,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",56901.0,INV-864915,4,low,Maersk Line,TX-00340,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",2546.89155,INV-401982,9,low,Kundenlogistik West,TX-00373,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",11128.5,INV-641554,1,low,CloudHost EU,TX-00447,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-7170.364233676801,INV-670147,1,low,McKinsey Deutschland,TX-00518,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-17247.4773860352,INV-926351,1,low,Schrauben Mueller Ohg,TX-00531,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-22054.73684059945,INV-996336,2,low,Maschinenbau Kessler Ag,TX-00578,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",1085.7287900000001,INV-303261,11,low,Product Use Modelling,TX-00667,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-5565.0388416,INV-702665,1,low,Reinigung Service Plus,TX-00723,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-10111.0231331,INV-463559,1,low,Reinigung Service Plus,TX-00743,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",601.678218,INV-986407,4,low,Maersk Line,TX-00765,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",-18787.63151772,INV-586119,1,low,Galvanik Partner,TX-00768,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",5226.4,INV-836956,1,low,Cellpower,TX-00776,negative_line
+"Negative spend (credit/refund). Confirm the original line is also in scope, otherwise the credit understates the inventory.",14105.3,INV-773640,6,low,Marriott Hotels,TX-00848,negative_line
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",7923.6,INV-216739,9,low,Kundenlogistik West,TX-00001,inconsistent_unit
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",,INV-617904,5,low,Entsorgung Sued GmbH,TX-00070,inconsistent_unit
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",,INV-940183,3,low,Stadtwerke Energie,TX-00136,inconsistent_unit
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",,INV-613707,11,low,Product Use Modelling,TX-00175,inconsistent_unit
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",,INV-961240,6,low,Deutsche Bahn,TX-00326,inconsistent_unit
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",,INV-537564,6,low,Deutsche Bahn,TX-00376,inconsistent_unit
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",,INV-135666,7,low,Hr Mobility Survey,TX-00662,inconsistent_unit
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",,INV-289052,4,low,Rail Cargo Europe,TX-00754,inconsistent_unit
+"Quantity present but unit '' not recognised - activity method unavailable, fell back to spend.",,INV-608679,3,low,Stadtwerke Energie,TX-00795,inconsistent_unit
+Intensity 58.5 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,2412213.0,INV-282927,5,high,Entsorgung Sued GmbH,TX-00091,outlier_intensity
+Intensity 37.4 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,1881995.1,INV-734992,12,high,Ruecknahme Service,TX-00165,outlier_intensity
+Intensity 96.4 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,2679637.44,INV-663996,5,high,Entsorgung Sued GmbH,TX-00188,outlier_intensity
+"Intensity 1,480.5 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.",19586407.5,INV-449472,12,high,Ruecknahme Service,TX-00194,outlier_intensity
+Intensity 199.7 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,10730391.0,INV-212537,12,high,Ruecknahme Service,TX-00236,outlier_intensity
+Intensity 81.2 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,5515321.32,INV-229410,12,high,Ruecknahme Service,TX-00280,outlier_intensity
+Intensity 10.4 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,13311.97014,INV-903774,4,high,DHL EXPRESS GmbH,TX-00299,outlier_intensity
+Intensity 979.8 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,17975471.28,INV-864118,5,high,Entsorgung Sued GmbH,TX-00350,outlier_intensity
+Intensity 591.3 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,15242665.500000002,INV-902245,5,high,Entsorgung Sued GmbH,TX-00357,outlier_intensity
+Intensity 26.9 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,2095020.1800000002,INV-401260,12,high,Ruecknahme Service,TX-00603,outlier_intensity
+Intensity 12.9 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,618437.2320000001,INV-149096,5,high,WERTSTOFF RECYCLING GmbH,TX-00630,outlier_intensity
+Intensity 274.9 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,23340959.880000003,INV-146616,5,high,Entsorgung Sued GmbH,TX-00672,outlier_intensity
+"Intensity 2,159.3 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.",19370920.380000003,INV-168163,5,high,Entsorgung Sued GmbH,TX-00747,outlier_intensity
+Intensity 54.7 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,672802.92,INV-118768,6,high,Marriott Hotels,TX-00763,outlier_intensity
+Intensity 28.7 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,826178.976,INV-517186,5,high,WERTSTOFF RECYCLING GmbH,TX-00838,outlier_intensity
+Intensity 227.7 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,12032751.540000001,INV-160282,12,high,Ruecknahme Service,TX-00850,outlier_intensity
+Intensity 13.5 kg CO2e/USD is far above the 95th percentile (1.21). Likely a unit error or misreported supplier value.,1143090.0,INV-386923,12,high,Ruecknahme Service,TX-00886,outlier_intensity
