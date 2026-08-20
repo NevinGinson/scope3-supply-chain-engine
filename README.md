@@ -1,4 +1,5 @@
 # Scope 3 Supply-Chain Emissions Engine
+https://scope3-supply-chain-engine-bttjqqizgpafmqgvpmgsb2.streamlit.app/
 
 **From messy supplier spend data to an auditable Scope 3 inventory** — with a primary/secondary
 data split, uncertainty ranges, double-counting guardrails and a full audit trail.
